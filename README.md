@@ -29,6 +29,7 @@ Analysts ask questions in everyday language ("how do I get a running total?"), w
 - Keyword search finds the right page in the top 5 for at most 42.5% of questions.
 - Semantic search raises this to 52.5%, and query rewriting to **67.5%**, with MRR more than doubling (0.25 to 0.60).
 - Averaged word vectors were also tested and performed worse than keyword search.
+- **Answer quality:** with query rewriting and hybrid retrieval, 77.5% of generated answers use a correct pandas function for the question. The model seldom follows the requested citation format (2.5% of answers cite the page in brackets), so citation formatting is the next improvement.
 
 Hit@k is the share of questions whose correct page appears in the top k results. MRR is the mean of 1 / rank of the first correct page.
 
