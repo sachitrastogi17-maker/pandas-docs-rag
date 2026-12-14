@@ -1,0 +1,41 @@
+id,question,gold pages
+1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna
+2,How can I drop rows that have empty or missing cells?,DataFrame.dropna
+3,How do I load a CSV file into pandas?,read_csv
+4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join
+5,How do I stack two DataFrames on top of each other?,concat
+6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table
+7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime
+8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut
+9,How do I split customers into four groups with an equal number of people in each?,qcut
+10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies
+11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts
+12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates
+13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values
+14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis
+15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe
+16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling
+17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample
+18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change
+19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum
+20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long
+21,How do I build a frequency table of gender against region?,crosstab
+22,How do I run my own function on every row of a table?,DataFrame.apply
+23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace
+24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace
+25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull
+26,How do I save my results to an Excel file?,DataFrame.to_excel
+27,How do I open an Excel spreadsheet in pandas?,read_excel
+28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest
+29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr
+30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric
+31,How do I pick rows by their index label?,DataFrame.loc
+32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head
+33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query
+34,How do I find the average order value for each city?,DataFrame.groupby
+35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift
+36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank
+37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip
+38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate
+39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin
+40,How do I create a list of every date in 2024?,date_range
