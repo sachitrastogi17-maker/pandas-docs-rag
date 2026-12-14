@@ -1,0 +1,241 @@
+retriever,id,question,gold_pages,top_3,rank_of_correct_page
+BM25,1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.sample | DataFrame.add | DataFrame.mod,not in top 10
+BM25,2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,DataFrame.dropna | DataFrame.empty | Series.dropna,1
+BM25,3,How do I load a CSV file into pandas?,read_csv,DataFrame.to_csv | Series.to_csv | read_csv,3
+BM25,4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,concat | DataFrame.combine | Series.combine,6
+BM25,5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.unstack | DataFrame.combine,10
+BM25,6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,pivot_table | DataFrame.pivot_table | DataFrame.set_index,1
+BM25,7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,DataFrame.to_timestamp | Series.to_timestamp | DataFrame.astype,8
+BM25,8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,DataFrame.resample | Series.resample | DataFrame.reindex_like,9
+BM25,9,How do I split customers into four groups with an equal number of people in each?,qcut,DataFrame.groupby | Series.groupby | cut,not in top 10
+BM25,10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,Series.factorize | factorize | crosstab,7
+BM25,11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,DataFrame.product | Series.product | DataFrame.prod,not in top 10
+BM25,12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.reset_index | DataFrame.drop | DataFrame.duplicated,6
+BM25,13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.rank | Series.rank | DataFrame.nlargest,not in top 10
+BM25,14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.reset_index | DataFrame.pct_change | Series.pct_change,9
+BM25,15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,DataFrame.describe | Series.describe | DataFrame.std,1
+BM25,16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,DataFrame.ewm | Series.ewm | DataFrame.rank,not in top 10
+BM25,17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,DataFrame.interpolate | Series.interpolate | DataFrame.convert_dtypes,not in top 10
+BM25,18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,DataFrame.set_index | Series.apply | to_datetime,8
+BM25,19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.eq | DataFrame.gt | DataFrame.lt,not in top 10
+BM25,20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,wide_to_long | pivot_table | DataFrame.pivot_table,1
+BM25,21,How do I build a frequency table of gender against region?,crosstab,concat | period_range | date_range,not in top 10
+BM25,22,How do I run my own function on every row of a table?,DataFrame.apply,DataFrame.to_gbq | DataFrame.reset_index | DataFrame.pivot_table,not in top 10
+BM25,23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,DataFrame.truncate | Series.truncate | factorize,5
+BM25,24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,DataFrame.swaplevel | Series.swaplevel | DataFrame.info,not in top 10
+BM25,25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,read_excel | Series.count | DataFrame.count,not in top 10
+BM25,26,How do I save my results to an Excel file?,DataFrame.to_excel,DataFrame.to_excel | Series.to_excel | read_excel,1
+BM25,27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | DataFrame.to_excel | Series.to_excel,1
+BM25,28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,DataFrame.get | Series.get | DataFrame.at,not in top 10
+BM25,29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,Series.reindex | DataFrame.reindex | DataFrame.corr,3
+BM25,30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,Series.name | read_excel | DataFrame.info,not in top 10
+BM25,31,How do I pick rows by their index label?,DataFrame.loc,DataFrame.to_sql | Series.to_sql | DataFrame.loc,3
+BM25,32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,DataFrame.head | Series.head | DataFrame.tail,1
+BM25,33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.index | DataFrame.loc | Series.loc,not in top 10
+BM25,34,How do I find the average order value for each city?,DataFrame.groupby,DataFrame.rank | Series.rank | Series.searchsorted,not in top 10
+BM25,35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,DataFrame.set_index | Series.apply | to_datetime,not in top 10
+BM25,36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,read_excel | DataFrame.rank | Series.rank,2
+BM25,37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,DataFrame.to_sql | Series.to_sql | DataFrame.truncate,6
+BM25,38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.pct_change | DataFrame.pct_change | date_range,not in top 10
+BM25,39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,DataFrame.dropna | DataFrame.nlargest | DataFrame.nsmallest,not in top 10
+BM25,40,How do I create a list of every date in 2024?,date_range,DataFrame.to_timestamp | Series.to_timestamp | Series.to_period,not in top 10
+TF-IDF,1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.dropna | DataFrame.fillna | Series.fillna,2
+TF-IDF,2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,DataFrame.dropna | Series.dropna | DataFrame.empty,1
+TF-IDF,3,How do I load a CSV file into pandas?,read_csv,DataFrame.to_csv | Series.to_csv | read_csv,3
+TF-IDF,4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,DataFrame.combine | DataFrame.combine_first | Series.combine_first,6
+TF-IDF,5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.combine | DataFrame.combine_first,not in top 10
+TF-IDF,6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,DataFrame.pivot_table | pivot_table | wide_to_long,1
+TF-IDF,7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,DataFrame.to_timestamp | Series.to_timestamp | DataFrame.pct_change,not in top 10
+TF-IDF,8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,DataFrame.resample | Series.resample | cut,3
+TF-IDF,9,How do I split customers into four groups with an equal number of people in each?,qcut,DataFrame.groupby | Series.groupby | cut,not in top 10
+TF-IDF,10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,Series.factorize | factorize | DataFrame.memory_usage,not in top 10
+TF-IDF,11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,Series.count | DataFrame.product | Series.product,not in top 10
+TF-IDF,12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.reset_index | DataFrame.from_dict | DataFrame.memory_usage,not in top 10
+TF-IDF,13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.rank | Series.rank | DataFrame.eq,not in top 10
+TF-IDF,14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.from_records | DataFrame.set_axis | DataFrame.pct_change,2
+TF-IDF,15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,DataFrame.std | Series.std | DataFrame.describe,3
+TF-IDF,16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,DataFrame.ewm | Series.ewm | DataFrame.rank,not in top 10
+TF-IDF,17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,DataFrame.convert_dtypes | Series.convert_dtypes | Series.isin,not in top 10
+TF-IDF,18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,DataFrame.set_index | Series.apply | to_datetime,4
+TF-IDF,19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.eq | DataFrame.gt | DataFrame.ne,not in top 10
+TF-IDF,20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,wide_to_long | pivot_table | DataFrame.pivot_table,1
+TF-IDF,21,How do I build a frequency table of gender against region?,crosstab,concat | crosstab | DataFrame.pivot_table,2
+TF-IDF,22,How do I run my own function on every row of a table?,DataFrame.apply,DataFrame.apply | DataFrame.agg | DataFrame.aggregate,1
+TF-IDF,23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,Series.factorize | factorize | DataFrame.from_dict,8
+TF-IDF,24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,DataFrame.swaplevel | Series.swaplevel | DataFrame.swapaxes,not in top 10
+TF-IDF,25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,Series.count | DataFrame.count | DataFrame.to_excel,not in top 10
+TF-IDF,26,How do I save my results to an Excel file?,DataFrame.to_excel,read_excel | DataFrame.to_excel | Series.to_excel,2
+TF-IDF,27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | DataFrame.to_excel | Series.to_excel,1
+TF-IDF,28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,DataFrame.get | Series.get | DataFrame.at,not in top 10
+TF-IDF,29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,read_excel | DataFrame.describe | Series.describe,not in top 10
+TF-IDF,30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,DataFrame.set_axis | Series.name | read_excel,not in top 10
+TF-IDF,31,How do I pick rows by their index label?,DataFrame.loc,Series.to_sql | DataFrame.to_sql | Series.idxmax,not in top 10
+TF-IDF,32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,DataFrame.first | Series.first | DataFrame.head,3
+TF-IDF,33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.filter | Series.filter | DataFrame.index,not in top 10
+TF-IDF,34,How do I find the average order value for each city?,DataFrame.groupby,DataFrame.rank | Series.rank | Series.index,not in top 10
+TF-IDF,35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,Series.value_counts | DataFrame.set_index | Series.apply,not in top 10
+TF-IDF,36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,read_excel | DataFrame.rank | Series.rank,2
+TF-IDF,37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,Series.to_sql | DataFrame.to_sql | DataFrame.insert,6
+TF-IDF,38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.pct_change | DataFrame.pct_change | Series.between_time,not in top 10
+TF-IDF,39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,DataFrame.dropna | DataFrame.merge | merge,not in top 10
+TF-IDF,40,How do I create a list of every date in 2024?,date_range,DataFrame.to_timestamp | Series.to_period | Series.to_timestamp,not in top 10
+Hybrid (BM25 + TF-IDF),1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.sample | DataFrame.fillna | DataFrame.mul,2
+Hybrid (BM25 + TF-IDF),2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,DataFrame.dropna | Series.dropna | DataFrame.empty,1
+Hybrid (BM25 + TF-IDF),3,How do I load a CSV file into pandas?,read_csv,DataFrame.to_csv | Series.to_csv | read_csv,3
+Hybrid (BM25 + TF-IDF),4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,DataFrame.combine | concat | DataFrame.combine_first,6
+Hybrid (BM25 + TF-IDF),5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.combine | DataFrame.unstack,not in top 10
+Hybrid (BM25 + TF-IDF),6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,pivot_table | DataFrame.pivot_table | wide_to_long,1
+Hybrid (BM25 + TF-IDF),7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,DataFrame.to_timestamp | Series.to_timestamp | DataFrame.astype,not in top 10
+Hybrid (BM25 + TF-IDF),8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,DataFrame.resample | Series.resample | DataFrame.reindex_like,5
+Hybrid (BM25 + TF-IDF),9,How do I split customers into four groups with an equal number of people in each?,qcut,DataFrame.groupby | Series.groupby | cut,not in top 10
+Hybrid (BM25 + TF-IDF),10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,Series.factorize | factorize | crosstab,not in top 10
+Hybrid (BM25 + TF-IDF),11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,DataFrame.product | Series.product | Series.count,not in top 10
+Hybrid (BM25 + TF-IDF),12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.reset_index | DataFrame.drop | DataFrame.memory_usage,7
+Hybrid (BM25 + TF-IDF),13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.rank | Series.rank | DataFrame.eq,not in top 10
+Hybrid (BM25 + TF-IDF),14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.pct_change | Series.pct_change | DataFrame.reset_index,5
+Hybrid (BM25 + TF-IDF),15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,DataFrame.std | DataFrame.describe | Series.std,2
+Hybrid (BM25 + TF-IDF),16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,DataFrame.ewm | Series.ewm | DataFrame.rank,not in top 10
+Hybrid (BM25 + TF-IDF),17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,DataFrame.convert_dtypes | DataFrame.interpolate | Series.convert_dtypes,not in top 10
+Hybrid (BM25 + TF-IDF),18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,DataFrame.set_index | Series.apply | to_datetime,4
+Hybrid (BM25 + TF-IDF),19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.eq | DataFrame.gt | DataFrame.lt,not in top 10
+Hybrid (BM25 + TF-IDF),20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,wide_to_long | pivot_table | DataFrame.pivot_table,1
+Hybrid (BM25 + TF-IDF),21,How do I build a frequency table of gender against region?,crosstab,concat | period_range | DataFrame.equals,7
+Hybrid (BM25 + TF-IDF),22,How do I run my own function on every row of a table?,DataFrame.apply,DataFrame.to_gbq | DataFrame.reset_index | DataFrame.apply,3
+Hybrid (BM25 + TF-IDF),23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,Series.factorize | factorize | DataFrame.truncate,5
+Hybrid (BM25 + TF-IDF),24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,DataFrame.swaplevel | Series.swaplevel | DataFrame.info,not in top 10
+Hybrid (BM25 + TF-IDF),25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,Series.count | DataFrame.count | read_excel,not in top 10
+Hybrid (BM25 + TF-IDF),26,How do I save my results to an Excel file?,DataFrame.to_excel,DataFrame.to_excel | Series.to_excel | read_excel,1
+Hybrid (BM25 + TF-IDF),27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | DataFrame.to_excel | Series.to_excel,1
+Hybrid (BM25 + TF-IDF),28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,DataFrame.get | Series.get | DataFrame.at,not in top 10
+Hybrid (BM25 + TF-IDF),29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,Series.reindex | DataFrame.reindex | DataFrame.mode,4
+Hybrid (BM25 + TF-IDF),30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,Series.name | read_excel | DataFrame.info,not in top 10
+Hybrid (BM25 + TF-IDF),31,How do I pick rows by their index label?,DataFrame.loc,DataFrame.to_sql | Series.to_sql | DataFrame.first,7
+Hybrid (BM25 + TF-IDF),32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,DataFrame.head | DataFrame.first | Series.head,1
+Hybrid (BM25 + TF-IDF),33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.filter | DataFrame.index | Series.filter,not in top 10
+Hybrid (BM25 + TF-IDF),34,How do I find the average order value for each city?,DataFrame.groupby,DataFrame.rank | Series.rank | Series.searchsorted,not in top 10
+Hybrid (BM25 + TF-IDF),35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,DataFrame.set_index | Series.apply | Series.sort_index,not in top 10
+Hybrid (BM25 + TF-IDF),36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,read_excel | DataFrame.rank | Series.rank,2
+Hybrid (BM25 + TF-IDF),37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,DataFrame.to_sql | Series.to_sql | DataFrame.truncate,5
+Hybrid (BM25 + TF-IDF),38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.pct_change | DataFrame.pct_change | Series.between_time,not in top 10
+Hybrid (BM25 + TF-IDF),39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,DataFrame.dropna | DataFrame.nlargest | DataFrame.nsmallest,not in top 10
+Hybrid (BM25 + TF-IDF),40,How do I create a list of every date in 2024?,date_range,DataFrame.to_timestamp | Series.to_timestamp | Series.to_period,not in top 10
+Dense (MiniLM),1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.backfill | Series.lt | Series.reindex,not in top 10
+Dense (MiniLM),2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,DataFrame.dropna | Series.dropna | DataFrame.empty,1
+Dense (MiniLM),3,How do I load a CSV file into pandas?,read_csv,read_csv | Series.to_csv | DataFrame.to_csv,1
+Dense (MiniLM),4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,DataFrame.to_sql | Series.to_sql | DataFrame.merge,3
+Dense (MiniLM),5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.align | DataFrame.combine_first,not in top 10
+Dense (MiniLM),6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,DataFrame.set_index | Series.apply | Series.transform,not in top 10
+Dense (MiniLM),7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,to_datetime | read_excel | Series.to_numpy,1
+Dense (MiniLM),8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,cut | Series.value_counts | DataFrame.values,1
+Dense (MiniLM),9,How do I split customers into four groups with an equal number of people in each?,qcut,DataFrame.groupby | Series.groupby | pivot_table,not in top 10
+Dense (MiniLM),10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,get_dummies | Series.factorize | DataFrame.astype,1
+Dense (MiniLM),11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,DataFrame.value_counts | DataFrame.count | Series.count,1
+Dense (MiniLM),12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.duplicated | DataFrame.drop_duplicates | Series.drop_duplicates,2
+Dense (MiniLM),13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.lt | DataFrame.gt | DataFrame.le,9
+Dense (MiniLM),14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.rename | DataFrame.rename_axis | Series.rename_axis,1
+Dense (MiniLM),15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,DataFrame.quantile | DataFrame.describe | Series.std,2
+Dense (MiniLM),16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,Series.resample | DataFrame.resample | DataFrame.quantile,7
+Dense (MiniLM),17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,Series.transform | DataFrame.transform | DataFrame.set_index,5
+Dense (MiniLM),18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,Series.pct_change | DataFrame.set_index | DataFrame.pct_change,1
+Dense (MiniLM),19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.lt | DataFrame.eq | DataFrame.gt,not in top 10
+Dense (MiniLM),20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,wide_to_long | DataFrame.set_index | json_normalize,1
+Dense (MiniLM),21,How do I build a frequency table of gender against region?,crosstab,pivot_table | cut | DataFrame.pivot_table,7
+Dense (MiniLM),22,How do I run my own function on every row of a table?,DataFrame.apply,pivot_table | DataFrame.pivot_table | crosstab,6
+Dense (MiniLM),23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,DataFrame.index | Series.map | get_dummies,2
+Dense (MiniLM),24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,Series.replace | DataFrame.replace | DataFrame.swaplevel,1
+Dense (MiniLM),25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,read_excel | DataFrame.dropna | DataFrame.isna,3
+Dense (MiniLM),26,How do I save my results to an Excel file?,DataFrame.to_excel,DataFrame.to_excel | Series.to_excel | read_excel,1
+Dense (MiniLM),27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | Series.to_excel | DataFrame.to_excel,1
+Dense (MiniLM),28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,DataFrame.lt | DataFrame.gt | DataFrame.le,8
+Dense (MiniLM),29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,DataFrame.corrwith | Series.compare | DataFrame.T,not in top 10
+Dense (MiniLM),30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,read_excel | DataFrame.to_string | DataFrame.replace,not in top 10
+Dense (MiniLM),31,How do I pick rows by their index label?,DataFrame.loc,Series.iloc | DataFrame.iloc | DataFrame.set_axis,6
+Dense (MiniLM),32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,DataFrame.head | Series.head | DataFrame.nsmallest,1
+Dense (MiniLM),33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.count | DataFrame.filter | DataFrame.isna,not in top 10
+Dense (MiniLM),34,How do I find the average order value for each city?,DataFrame.groupby,DataFrame.nsmallest | pivot_table | DataFrame.pivot_table,not in top 10
+Dense (MiniLM),35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,Series.apply | DataFrame.set_index | Series.last,not in top 10
+Dense (MiniLM),36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,DataFrame.lt | DataFrame.gt | DataFrame.nsmallest,not in top 10
+Dense (MiniLM),37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,DataFrame.clip | Series.idxmin | cut,1
+Dense (MiniLM),38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.fillna | Series.reindex | DataFrame.fillna,not in top 10
+Dense (MiniLM),39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,DataFrame.dropna | DataFrame.drop_duplicates | json_normalize,not in top 10
+Dense (MiniLM),40,How do I create a list of every date in 2024?,date_range,Series.to_numpy | date_range | unique,2
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.backfill | Series.lt | DataFrame.fillna,3
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,DataFrame.dropna | Series.dropna | DataFrame.empty,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),3,How do I load a CSV file into pandas?,read_csv,DataFrame.to_csv | Series.to_csv | read_csv,3
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,DataFrame.combine | concat | DataFrame.combine_first,4
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.combine | DataFrame.combine_first,5
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,DataFrame.set_index | DataFrame.pivot_table | Series.apply,2
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,read_json | to_datetime | DataFrame.to_stata,2
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,cut | DataFrame.round | Series.value_counts,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),9,How do I split customers into four groups with an equal number of people in each?,qcut,DataFrame.groupby | Series.groupby | cut,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,Series.factorize | factorize | get_dummies,3
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,Series.count | DataFrame.count | Series.product,8
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.duplicated | DataFrame.drop | DataFrame.dropna,5
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.rank | DataFrame.nlargest | Series.rank,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.rename_axis | Series.rename_axis | DataFrame.drop,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,Series.std | DataFrame.std | DataFrame.describe,3
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,DataFrame.ewm | Series.ewm | timedelta_range,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,period_range | date_range | crosstab,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,Series.apply | DataFrame.set_index | Series.pct_change,3
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.eq | DataFrame.gt | DataFrame.lt,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,wide_to_long | pivot_table | DataFrame.pivot_table,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),21,How do I build a frequency table of gender against region?,crosstab,period_range | crosstab | pivot_table,2
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),22,How do I run my own function on every row of a table?,DataFrame.apply,DataFrame.apply | DataFrame.pivot_table | pivot_table,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,get_dummies | Series.factorize | factorize,7
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,DataFrame.swaplevel | Series.swaplevel | DataFrame.info,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,read_excel | Series.count | DataFrame.count,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),26,How do I save my results to an Excel file?,DataFrame.to_excel,DataFrame.to_excel | Series.to_excel | read_excel,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | Series.to_excel | DataFrame.to_excel,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,DataFrame.describe | Series.describe | DataFrame.rank,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,DataFrame.corrwith | DataFrame.corr | DataFrame.describe,2
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,read_excel | DataFrame.info | DataFrame.replace,9
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),31,How do I pick rows by their index label?,DataFrame.loc,DataFrame.filter | DataFrame.drop | Series.filter,6
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,DataFrame.head | Series.head | DataFrame.tail,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.filter | Series.filter | DataFrame.index,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),34,How do I find the average order value for each city?,DataFrame.groupby,Series.index | DataFrame.rank | Series.rank,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,Series.apply | DataFrame.set_index | Series.first,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,DataFrame.rank | Series.rank | DataFrame.sort_values,1
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,DataFrame.to_sql | Series.to_sql | DataFrame.truncate,5
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.reindex | date_range | Series.reindex_like,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,DataFrame.dropna | DataFrame.nlargest | DataFrame.drop_duplicates,not in top 10
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),40,How do I create a list of every date in 2024?,date_range,Series.last | DataFrame.last | DataFrame.to_timestamp,7
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),1,How do I fill missing values in a DataFrame with zero?,DataFrame.fillna,DataFrame.fillna | DataFrame.ffill | Series.fillna,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),2,How can I drop rows that have empty or missing cells?,DataFrame.dropna,Series.dropna | DataFrame.dropna | DataFrame.notna,2
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),3,How do I load a CSV file into pandas?,read_csv,read_csv | DataFrame.to_csv | Series.to_csv,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),4,"How do I combine two tables on a shared customer ID, like a SQL join?",merge|DataFrame.merge|DataFrame.join,DataFrame.merge | merge | DataFrame.combine,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),5,How do I stack two DataFrames on top of each other?,concat,DataFrame.stack | DataFrame.combine | DataFrame.combine_first,5
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),6,How can I make a spreadsheet-style summary that sums sales by region and month?,pivot_table|DataFrame.pivot_table,DataFrame.set_index | Series.apply | Series.groupby,4
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),7,How do I convert a column of text like '2024-03-01' into real dates?,to_datetime,to_datetime | read_sql | read_csv,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),8,"How do I put ages into bins like 0-18, 18-35 and 35-60?",cut,cut | DataFrame.std | Series.std,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),9,How do I split customers into four groups with an equal number of people in each?,qcut,cut | DataFrame.groupby | Series.groupby,7
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),10,How do I one-hot encode a categorical column for a machine learning model?,get_dummies,get_dummies | Series.factorize | DataFrame.memory_usage,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),11,How do I count how many times each product appears in a column?,Series.value_counts|DataFrame.value_counts,Series.count | Series.product | DataFrame.product,6
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),12,How do I remove repeated rows from my data?,DataFrame.drop_duplicates,DataFrame.duplicated | DataFrame.drop_duplicates | Series.drop_duplicates,2
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),13,How can I order the rows from the highest revenue to the lowest?,DataFrame.sort_values,DataFrame.nlargest | DataFrame.nsmallest | Series.sort_values,not in top 10
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),14,How do I change the names of my columns?,DataFrame.rename|DataFrame.set_axis,DataFrame.rename | DataFrame.rename_axis | Series.rename_axis,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),15,"How do I get the mean, standard deviation and quartiles of every numeric column?",DataFrame.describe,DataFrame.describe | Series.describe | DataFrame.std,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),16,How do I calculate a 7-day moving average of daily sales?,DataFrame.rolling|Series.rolling,timedelta_range | period_range | DataFrame.last,7
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),17,How do I turn daily data into monthly totals?,DataFrame.resample|Series.resample,Series.transform | DataFrame.transform | Series.groupby,not in top 10
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),18,How do I calculate month-over-month growth as a percentage?,DataFrame.pct_change|Series.pct_change,DataFrame.pct_change | Series.pct_change | Series.apply,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),19,How do I get a running total of revenue?,DataFrame.cumsum|Series.cumsum,DataFrame.eq | DataFrame.gt | DataFrame.ne,not in top 10
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),20,How do I reshape a wide table with one column per year into a long table?,melt|DataFrame.melt|wide_to_long,DataFrame.melt | melt | wide_to_long,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),21,How do I build a frequency table of gender against region?,crosstab,Series.groupby | DataFrame.groupby | Series.value_counts,not in top 10
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),22,How do I run my own function on every row of a table?,DataFrame.apply,DataFrame.applymap | DataFrame.apply | DataFrame.agg,2
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),23,How do I translate codes like 'M' and 'F' into 'Male' and 'Female' using a dictionary?,Series.map|Series.replace|DataFrame.replace,DataFrame.replace | Series.replace | DataFrame.truncate,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),24,How do I swap every 'N/A' text value for something else?,DataFrame.replace|Series.replace,DataFrame.replace | Series.replace | Series.map,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),25,How do I find out which cells are missing?,DataFrame.isna|isna|DataFrame.isnull,Series.isnull | DataFrame.isnull | Series.count,2
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),26,How do I save my results to an Excel file?,DataFrame.to_excel,DataFrame.to_excel | Series.to_excel | read_excel,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),27,How do I open an Excel spreadsheet in pandas?,read_excel,read_excel | DataFrame.to_excel | Series.to_excel,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),28,How do I get the top 10 customers by spend?,DataFrame.nlargest|Series.nlargest,Series.groupby | DataFrame.groupby | DataFrame.at,not in top 10
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),29,How do I see how strongly two numeric columns move together?,DataFrame.corr|Series.corr,DataFrame.corr | DataFrame.corrwith | Series.autocorr,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),30,How do I change a column from text to whole numbers?,DataFrame.astype|Series.astype|to_numeric,to_numeric | read_excel | DataFrame.info,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),31,How do I pick rows by their index label?,DataFrame.loc,DataFrame.drop | DataFrame.filter | Series.filter,6
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),32,How do I select the first five rows by position number?,DataFrame.iloc|DataFrame.head,read_csv | Series.head | DataFrame.head,3
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),33,"How can I filter rows by writing a condition as a string, like 'age > 30'?",DataFrame.query,DataFrame.query | DataFrame.filter | Series.filter,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),34,How do I find the average order value for each city?,DataFrame.groupby,DataFrame.nsmallest | DataFrame.rank | Series.rank,8
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),35,How do I put last month's value next to this month's value?,DataFrame.shift|Series.shift,DataFrame.set_index | Series.apply | Series.first,6
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),36,"How do I give each salesperson a position like 1st, 2nd, 3rd by sales?",DataFrame.rank|Series.rank,DataFrame.rank | Series.rank | Series.groupby,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),37,How do I cap values so nothing is below 0 or above 100?,DataFrame.clip|Series.clip,DataFrame.clip | Series.clip | DataFrame.insert,1
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),38,How do I fill gaps in a time series by drawing a straight line between the known points?,DataFrame.interpolate|Series.interpolate,Series.fillna | DataFrame.fillna | Series.reindex,8
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),39,"How do I keep only rows where the country is one of India, Japan or Brazil?",DataFrame.isin|Series.isin,read_csv | DataFrame.drop_duplicates | DataFrame.nlargest,8
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),40,How do I create a list of every date in 2024?,date_range,date_range | Series.to_timestamp | timedelta_range,1

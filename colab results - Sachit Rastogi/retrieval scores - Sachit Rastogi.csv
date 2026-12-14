@@ -1,0 +1,7 @@
+retriever,hit@1_%,hit@3_%,hit@5_%,MRR,questions
+BM25,17.5,27.5,30.0,0.248,40
+TF-IDF,12.5,35.0,37.5,0.239,40
+Hybrid (BM25 + TF-IDF),15.0,27.5,42.5,0.252,40
+Dense (MiniLM),35.0,50.0,52.5,0.443,40
+Hybrid (BM25 + TF-IDF + Dense (MiniLM)),20.0,42.5,52.5,0.33,40
+Query rewrite + Hybrid (BM25 + TF-IDF + Dense (MiniLM)),50.0,62.5,67.5,0.599,40
